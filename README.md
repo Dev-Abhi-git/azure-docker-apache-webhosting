@@ -77,3 +77,6 @@ docker run -d --name c04 -p 8084:80 footcap-apache:v1
 * [Deployment Runbook](docs/deployment-runbook.md)
 * [Azure Compute, Storage & Disk Engineering Notes](docs/azure-storage-and-disks.md)
 * [Production & Scalability Roadmap](docs/architecture-improvements.md)
+## Live Deployment Preview
+
+![Deployed Footcap Storefront on Azure Apache Container](assets/deployed-website-preview.jpg)
